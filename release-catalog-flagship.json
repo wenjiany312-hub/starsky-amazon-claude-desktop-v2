@@ -2,24 +2,24 @@
   "schema": 1,
   "product": "starsky-claude-v2",
   "tier": "flagship",
-  "latest_preview": "3.1.52",
-  "stable_release": "3.1.51",
-  "version": "3.1.52",
-  "plugin_version": "3.1.52+claude-flagship.20261129.2",
-  "engine_version": "0.2.0-alpha.43",
-  "updated": "2026-11-29",
-  "release_url": "https://github.com/wenjiany312-hub/starsky-amazon-claude-desktop-v2/releases/tag/v3.1.52-claude-flagship",
+  "latest_preview": "3.1.53",
+  "stable_release": "3.1.52",
+  "version": "3.1.53",
+  "plugin_version": "3.1.53+claude-flagship.20261130.1",
+  "engine_version": "0.2.0-alpha.44",
+  "updated": "2026-11-30",
+  "release_url": "https://github.com/wenjiany312-hub/starsky-amazon-claude-desktop-v2/releases/tag/v3.1.53-claude-flagship",
   "platforms": {
     "windows": {
-      "file": "Starsky-Claude-Flagship-3.1.52-windows.zip",
-      "sha256": "86d6c9102a10ab1c5ff3c423637c963ea21f5cbb040787a157004fc13fd3f14e",
-      "bytes": 14187925
+      "file": "Starsky-Claude-Flagship-3.1.53-windows.zip",
+      "sha256": "50704b232cc9d1c3f693a1e74ba47495f737486167105ab76049519e49f6796b",
+      "bytes": 14196705
     },
     "macos": {
-      "file": "Starsky-Claude-Flagship-3.1.52-macos.zip",
-      "sha256": "d1b19af5ecb7998c819013caae3deba1031302417c604b1b368c89401d662594",
-      "bytes": 14185183
+      "file": "Starsky-Claude-Flagship-3.1.53-macos.zip",
+      "sha256": "208d57bcbe810f7155d7fb9ae84a9ca6be661e936d538f4f3a93618c801f8945",
+      "bytes": 14193964
     }
   },
-  "release_tag": "v3.1.52-claude-flagship"
+  "release_tag": "v3.1.53-claude-flagship"
 }
