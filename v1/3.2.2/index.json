@@ -1,0 +1,11 @@
+{
+  "bytes": 4502,
+  "file": "grants.zip",
+  "generated_at": "2026-12-18T05:18:57.477365+00:00",
+  "key_id": "071da054a9f053b438e8eb4a7d85c3c0",
+  "payload_sha256": "0c903807fd9e68ed55b82b951605994215f88dcccaaba06d93d1fe4d3be78ed9",
+  "product": "starsky-claude-v2",
+  "schema": 1,
+  "sha256": "4c7517ba98301b7ae22184bb1a2657b5a4369f73c4285fceb04dbb78c468f9c1",
+  "version": "3.2.2"
+}
