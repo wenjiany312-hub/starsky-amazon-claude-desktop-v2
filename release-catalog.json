@@ -11,13 +11,13 @@
   "platforms": {
     "windows": {
       "file": "Starsky-Claude-3.2.5-windows.zip",
-      "sha256": "2b6e1a6b298bb4e5c6461ad6a5afb78941feddafddacc1bc65d776a04e343a78",
-      "bytes": 7280150
+      "sha256": "487833aab877b7ef4ac553048dadbcb578ec22d0a59d23f614fbafe4691e663d",
+      "bytes": 7302049
     },
     "macos": {
       "file": "Starsky-Claude-3.2.5-macos.zip",
-      "sha256": "7684f5748e049ad99bedf7a5b1c884c6b5ab13b3805e47500a6aacd7ac45765a",
-      "bytes": 7277404
+      "sha256": "7c9f8db3886f3e277aab9172413090c9610d10a6a5c18f16e805cb319df7a860",
+      "bytes": 7299311
     }
   }
 }

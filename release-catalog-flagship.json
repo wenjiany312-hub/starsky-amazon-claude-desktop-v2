@@ -11,13 +11,13 @@
   "platforms": {
     "windows": {
       "file": "Starsky-Claude-Flagship-3.2.5-windows.zip",
-      "sha256": "6dcbcf231bfb998520ef92815869cf3fb0c413c2b9b1a53ff2570d5e5b9ded2e",
-      "bytes": 16535211
+      "sha256": "22b4070ed2a5dd4eea8bfba88dacde1a22c56bd3094e68c5d7794f6663d523b3",
+      "bytes": 16668455
     },
     "macos": {
       "file": "Starsky-Claude-Flagship-3.2.5-macos.zip",
-      "sha256": "1f02e39ea75724afac63f3b46c4068b498cd24f3f8fa1f51534e2c01f0d87700",
-      "bytes": 16532476
+      "sha256": "cfba976f98ed35a027bde938e79af6dea552abf4549c1b52f457e711a502ac36",
+      "bytes": 16665719
     }
   },
   "engine_version": "0.2.0-alpha.59",
