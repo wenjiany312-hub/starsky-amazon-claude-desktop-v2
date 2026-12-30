@@ -5,19 +5,19 @@
   "latest_preview": "3.2.7",
   "stable_release": "3.2.7",
   "version": "3.2.7",
-  "plugin_version": "3.2.7+claude-flagship.20261229.2",
-  "updated": "2026-12-29",
+  "plugin_version": "3.2.7+claude-flagship.20261230.1",
+  "updated": "2026-12-30",
   "release_url": "https://github.com/wenjiany312-hub/starsky-amazon-claude-desktop-v2/releases/tag/v3.2.7-claude-flagship",
   "platforms": {
     "windows": {
       "file": "Starsky-Claude-Flagship-3.2.7-windows.zip",
-      "sha256": "0f6ebd7c0647cc713749dc7317300785ba3010419a0c2a6f58ef36804d22727c",
-      "bytes": 16394219
+      "sha256": "d9d54f3fafb7709755430ea48b6f616a9ecce6076c01d5755d39004df116b38c",
+      "bytes": 16398883
     },
     "macos": {
       "file": "Starsky-Claude-Flagship-3.2.7-macos.zip",
-      "sha256": "32ce6792bb84a4396341b24a4e641cfb0f507b7a08b6553ab2a85f1ab52fd055",
-      "bytes": 16391484
+      "sha256": "eb15eafd449899d25cc4242c05d6437a8451826d135d66b3eb33ad3ba93b37e6",
+      "bytes": 16396141
     }
   },
   "engine_version": "0.2.0-alpha.61",

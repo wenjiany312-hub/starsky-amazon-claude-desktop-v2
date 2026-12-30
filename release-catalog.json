@@ -5,19 +5,19 @@
   "latest_preview": "3.2.7",
   "stable_release": "3.2.7",
   "version": "3.2.7",
-  "plugin_version": "3.2.7+claude-desktop.20261229.2",
-  "updated": "2026-12-29",
+  "plugin_version": "3.2.7+claude-desktop.20261230.1",
+  "updated": "2026-12-30",
   "release_url": "https://github.com/wenjiany312-hub/starsky-amazon-claude-desktop-v2/releases/tag/v3.2.7",
   "platforms": {
     "windows": {
       "file": "Starsky-Claude-3.2.7-windows.zip",
-      "sha256": "6d6a1cfe7fb7b2537ac4963e34d9e60a7a6e85eb4832dfead856c2bd8fbd8b26",
-      "bytes": 6978234
+      "sha256": "2c7aced360cea7742d608639d8572ed640d104d70e54612dde5aaa0c6c199dca",
+      "bytes": 6982897
     },
     "macos": {
       "file": "Starsky-Claude-3.2.7-macos.zip",
-      "sha256": "389dac16f63cb3ac1f5b59b61a44ec753bc288fdb079bff757afd20963b31a15",
-      "bytes": 6975493
+      "sha256": "d6eeaf3568cce2c6b484f5ff0f42620c6104079d8bed73dd8df44fcd0663baaa",
+      "bytes": 6980160
     }
   }
 }
